@@ -217,13 +217,17 @@ export function cards(t, cfg, photo, data) {
   const list = [],
     add = (name, width, height, title, content, href) =>
       list.push({ name, width, height, title, content, href })
+  // The entire image is a single link. Keep the portfolio links just below it.
+  const instagram = cfg.links.find(([slug]) => slug === 'instagram')?.[2]
+  const handle = new URL(instagram).pathname.split('/').filter(Boolean)[0]
+  if (!handle) throw Error('Set an Instagram profile URL in config.json')
   add(
     'header',
     1280,
     420,
-    cfg.name + ' · ' + cfg.role + ' · ' + cfg.location + ' · Open portfolio',
-    hero(t, cfg, photo),
-    cfg.portfolio,
+    cfg.name + ' · ' + cfg.role + ' · ' + cfg.location + ' · Instagram: ' + handle,
+    hero(t, cfg, photo, handle),
+    instagram,
   )
   add(
     'about',

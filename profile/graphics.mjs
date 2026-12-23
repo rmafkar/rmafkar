@@ -136,7 +136,7 @@ const letters = {
   Z: '1f01020408101f',
   ' ': '00000000000000',
 }
-export function hero(t, cfg, photo) {
+export function hero(t, cfg, photo, handle) {
   const dark = t === themes.dark
   const shades = dark
     ? ['#0d1b2d', '#142f4b', '#184970', '#276e9e', '#489bc9', '#7bcff7', '#d3f3ff']
@@ -154,7 +154,15 @@ export function hero(t, cfg, photo) {
   }
   const name = cfg.shortName.toUpperCase()
   if (!/^[A-Z ]{1,8}$/.test(name)) throw Error('Use up to 8 letters in shortName')
-  out += text(434, 73, 27, cfg.name, t.fg) + text(1237, 73, 24, '@' + cfg.username, t.sky, 'end')
+  out += text(434, 73, 27, cfg.name, t.fg)
+  const fontSize = Math.min(25, 380 / (0.6 * handle.length))
+  const chipWidth = Math.ceil(0.6 * fontSize * handle.length) + 112
+  const chipX = 1248 - chipWidth
+  out +=
+    rect(chipX, 33, chipWidth, 61, t.panel, 15) +
+    icon('instagram', chipX + 18, 48, 31, t.sky) +
+    text(chipX + 61, 72, fontSize, handle, t.sky) +
+    arrow(1211, 54, t.sky)
   const cols = name.length * 6 - 1,
     step = Math.min(23, Math.floor(801 / cols)),
     start = 435,
@@ -185,6 +193,5 @@ export function hero(t, cfg, photo) {
     text(434, 318, 35, cfg.role, t.fg) +
     rect(437, 352, 12, 12, t.hot, 2) +
     text(465, 368, 25, cfg.location, t.muted)
-  out += text(1205, 368, 24, 'Portfolio', t.sky, 'end') + arrow(1218, 350, t.sky)
   return out
 }
