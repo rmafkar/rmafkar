@@ -15,12 +15,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Sample data. 121 commits, 9 pull requests, 4 issues, 7 stars, 12 repositories"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Sample data. Languages. JavaScript 35%, PHP 27%, HTML 21%, CSS 12%, Kotlin 5%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="0 commits, 0 pull requests, 0 issues, 0 stars, 7 repositories"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Languages. HTML 36%, PHP 26%, CSS 22%, JavaScript 16%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Sample data. 587 contributions, current streak 0 days, longest 13 days"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="0 contributions, current streak 0 days, longest 0 days"></picture>
 </p>
 
 <p align="center">
@@ -52,9 +52,9 @@
 <ul>
 <li>Building Luna, a Tamil and English voice assistant Now. Testing offline messages over Bluetooth with MeshBridge 2026. Built StyleHub for shoppers and store managers 2026. Started my HND in Computing at BCAS Campus, Kalmunai 2025. Started my Diploma in Information Technology 2024</li>
 <li>HTML, CSS, JavaScript, TypeScript, React, Vite, PHP, MySQL, Java, Kotlin, Android Studio, Git, GitHub, VS Code, Vercel, Windows</li>
-<li>Sample data. 121 commits, 9 pull requests, 4 issues, 7 stars, 12 repositories</li>
-<li>Sample data. Languages. JavaScript 35%, PHP 27%, HTML 21%, CSS 12%, Kotlin 5%</li>
-<li>Sample data. 587 contributions, current streak 0 days, longest 13 days</li>
+<li>0 commits, 0 pull requests, 0 issues, 0 stars, 7 repositories</li>
+<li>Languages. HTML 36%, PHP 26%, CSS 22%, JavaScript 16%</li>
+<li>0 contributions, current streak 0 days, longest 0 days</li>
 <li><a href="https://github.com/rmafkar/StyleHub-Clothing-Store">StyleHub-Clothing-Store. A clothing store where customers track orders and staff manage products. PHP</a></li>
 <li><a href="https://github.com/rmafkar/rmafkar">rmafkar. This profile turns my GitHub activity into animated SVG cards. JavaScript</a></li>
 <li><a href="https://github.com/rmafkar/rmafkar.github.io">rmafkar.github.io. An earlier version of my portfolio, built with HTML, CSS and JavaScript. HTML</a></li>
