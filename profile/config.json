@@ -1,0 +1,51 @@
+{
+  "username": "rmafkar",
+  "name": "Mohamed Afkar",
+  "shortName": "AFKAR",
+  "role": "Software Engineering Student",
+  "location": "Pottuvil, Sri Lanka",
+  "portfolio": "https://mohamedafkar.vercel.app/",
+  "avatar": "avatar.png",
+  "crop": { "left": 125, "top": 45, "size": 282 },
+  "about": [
+    ["Building Luna, a Tamil and English voice assistant", "Now"],
+    ["Testing offline messages over Bluetooth with MeshBridge", "2026"],
+    ["Built StyleHub for shoppers and store managers", "2026"],
+    ["Started my HND in Computing at BCAS Campus, Kalmunai", "2025"],
+    ["Started my Diploma in Information Technology", "2024"]
+  ],
+  "stack": [
+    ["html5", "HTML"], ["css", "CSS"], ["javascript", "JavaScript"], ["typescript", "TypeScript"],
+    ["react", "React"], ["vite", "Vite"], ["php", "PHP"], ["mysql", "MySQL"],
+    ["openjdk", "Java"], ["kotlin", "Kotlin"], ["androidstudio", "Android Studio"], ["git", "Git"],
+    ["github", "GitHub"], ["visualstudiocode", "VS Code"], ["vercel", "Vercel"], ["windows", "Windows"]
+  ],
+  "projects": [
+    {
+      "repo": "StyleHub-Clothing-Store", "icon": "bag",
+      "description": "A clothing store where customers track orders and staff manage products.",
+      "language": "PHP", "tags": ["MySQL", "E-commerce"]
+    },
+    {
+      "repo": "rmafkar", "icon": "grid",
+      "description": "This profile turns my GitHub activity into animated SVG cards.",
+      "language": "JavaScript", "tags": ["Node.js", "Actions"]
+    },
+    {
+      "repo": "rmafkar.github.io", "icon": "browser",
+      "description": "An earlier version of my portfolio, built with HTML, CSS and JavaScript.",
+      "language": "HTML", "tags": ["CSS", "Portfolio"]
+    },
+    {
+      "repo": "Love-Me-Valentine", "icon": "heart",
+      "description": "A playful yes-or-no page that reacts to your choice with a video.",
+      "language": "JavaScript", "tags": ["HTML", "Interaction"]
+    }
+  ],
+  "links": [
+    ["instagram", "Instagram", "https://www.instagram.com/mr.obito_103/"],
+    ["github", "GitHub", "https://github.com/rmafkar"],
+    ["linkedin", "LinkedIn", "https://www.linkedin.com/in/mohamed-afkar/"],
+    ["gmail", "Email", "mailto:rmafkar00@gmail.com"]
+  ]
+}
